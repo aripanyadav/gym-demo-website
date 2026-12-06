@@ -1,0 +1,123 @@
+.stories__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.story {
+  overflow: hidden;
+  transition:
+    transform 0.3s var(--ease),
+    border-color 0.3s ease;
+}
+
+.story:hover {
+  transform: translateY(-5px);
+  border-color: var(--line-strong);
+}
+
+/* metric panel (no member photos) */
+.story__metric {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+  justify-content: center;
+  min-height: 11rem;
+  padding: 1.6rem 1.3rem;
+  background:
+    radial-gradient(120% 120% at 100% 0%, rgba(201, 247, 90, 0.14), transparent 55%),
+    linear-gradient(160deg, var(--surface-3), var(--surface-2));
+  border-bottom: 1px solid var(--line);
+  overflow: hidden;
+}
+
+.story__metric::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 28px 28px;
+  mask-image: radial-gradient(120% 100% at 50% 50%, #000 25%, transparent 100%);
+  pointer-events: none;
+}
+
+.story__result {
+  font-family: var(--font-display);
+  font-size: clamp(2.1rem, 4vw, 2.8rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  color: var(--accent);
+}
+
+.story__result-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-soft);
+}
+
+.story__result-plan {
+  margin-top: 0.55rem;
+  padding: 0.32rem 0.7rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.story__body {
+  padding: 1.15rem 1.2rem 1.3rem;
+}
+
+.story__meta {
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.story__body blockquote {
+  margin: 0.65rem 0 0.9rem;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--text-soft);
+}
+
+.story__plan {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.story__plan svg {
+  color: var(--accent);
+}
+
+.stories__note {
+  max-width: 68ch;
+  margin-top: 1.8rem;
+  font-size: 0.76rem;
+  line-height: 1.6;
+  color: #6f7885;
+}
+
+@media (max-width: 980px) {
+  .stories__grid {
+    grid-template-columns: 1fr;
+    max-width: 440px;
+    margin-inline: auto;
+  }
+}

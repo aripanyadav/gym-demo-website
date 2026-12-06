@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Forgehaus Fitness">
+  <rect width="64" height="64" rx="16" fill="#0a0c0f"/>
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="none" stroke="#c9f75a" stroke-opacity=".28"/>
+  <path d="M36 10 19 35h11l-3 19 17-25H33l3-19Z" fill="#c9f75a"/>
+</svg>

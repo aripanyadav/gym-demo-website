@@ -1,0 +1,59 @@
+.page {
+  padding-block: clamp(3rem, 8vw, 6rem);
+}
+
+.legal__inner {
+  max-width: 760px;
+}
+
+.legal__back {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--muted);
+  transition: color 0.2s ease;
+}
+
+.legal__back:hover {
+  color: var(--accent);
+}
+
+.legal__title {
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  line-height: 0.98;
+  text-transform: uppercase;
+  letter-spacing: -0.025em;
+}
+
+.legal__intro {
+  margin-top: 1.1rem;
+  color: var(--muted);
+  font-size: 1.02rem;
+  max-width: 60ch;
+}
+
+.legal__body {
+  margin-top: 2.5rem;
+  display: grid;
+  gap: 1.75rem;
+}
+
+.legal__body h2 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+  color: var(--text);
+}
+
+.legal__body p {
+  color: var(--text-soft);
+}
+
+.legal__note {
+  padding: 1.1rem 1.25rem;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--text-soft);
+}
