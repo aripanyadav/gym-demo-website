@@ -141,11 +141,7 @@ export default function BookingModal({ plan, onClose }: Props) {
             <span className="modal__success-icon">
               <Icon name="check" size={26} />
             </span>
-            <h2 id="booking-title">You are on the list</h2>
-            <p>
-              Thanks {fields.name.trim().split(' ')[0]}. A coach will call you within one working
-              day to confirm your {plan} and book your free movement assessment.
-            </p>
+            <h2 id="booking-title">Demo submission — your request was not sent or stored, and no one will contact you.</h2>
             <dl className="modal__summary">
               <div>
                 <dt>Enquiry</dt>
@@ -177,6 +173,7 @@ export default function BookingModal({ plan, onClose }: Props) {
               <strong>{plan}</strong>
             </div>
 
+            <p className="demo-form-note">Demo form — messages are not sent or stored.</p>
             <form className="modal__form" onSubmit={handleSubmit} noValidate>
               <div className="field">
                 <label htmlFor="booking-name">Full name</label>
@@ -274,10 +271,7 @@ export default function BookingModal({ plan, onClose }: Props) {
                 Request my free trial
                 <Icon name="arrowRight" size={18} className="btn__icon" />
               </button>
-              <p className="form-note">
-                No payment needed. By submitting you agree to be contacted about your enquiry. We
-                never share your details.
-              </p>
+              <p className="form-note">No payment needed. Demo only.</p>
             </form>
           </>
         )}
