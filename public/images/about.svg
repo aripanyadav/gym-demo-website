@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="Abstract dark card with lime kettlebell illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#0a0c10"/>
+      <stop offset="1" stop-color="#161a21"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.5">
+      <stop offset="0" stop-color="#c9f75a" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#c9f75a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#aee92f"/>
+      <stop offset="1" stop-color="#c9f75a"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.5" stop-color="#07080a" stop-opacity="0"/>
+      <stop offset="1" stop-color="#07080a" stop-opacity="0.55"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0 H0 V44" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#grid)"/>
+  <circle cx="400" cy="430" r="300" fill="url(#glow)"/>
+
+  <!-- frame corners -->
+  <path d="M46 120 V70 H120" fill="none" stroke="#c9f75a" stroke-opacity="0.4" stroke-width="3" stroke-linecap="round"/>
+  <path d="M754 120 V70 H680" fill="none" stroke="#c9f75a" stroke-opacity="0.4" stroke-width="3" stroke-linecap="round"/>
+  <path d="M46 880 V930 H120" fill="none" stroke="#c9f75a" stroke-opacity="0.4" stroke-width="3" stroke-linecap="round"/>
+  <path d="M754 880 V930 H680" fill="none" stroke="#c9f75a" stroke-opacity="0.4" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- concentric rings -->
+  <circle cx="400" cy="430" r="210" fill="none" stroke="#c9f75a" stroke-opacity="0.16" stroke-width="1.5"/>
+  <circle cx="400" cy="430" r="150" fill="none" stroke="#c9f75a" stroke-opacity="0.12" stroke-width="1.5"/>
+
+  <!-- kettlebell -->
+  <g transform="translate(400 430) scale(5.2)">
+    <path d="M-12 -11 a12 12 0 0 1 24 0" fill="none" stroke="url(#accent)" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M-10 3 C -18 21 -18 30 -12 30 L12 30 C18 30 18 21 10 3 Z" fill="url(#accent)"/>
+    <rect x="-10" y="0" width="20" height="7" rx="3" fill="#07080a" opacity="0.22"/>
+  </g>
+
+  <!-- accent chips -->
+  <rect x="120" y="300" width="44" height="44" rx="10" fill="#c9f75a" opacity="0.14" transform="rotate(10 142 322)"/>
+  <rect x="636" y="560" width="50" height="50" rx="12" fill="none" stroke="#c9f75a" stroke-opacity="0.3" stroke-width="2" transform="rotate(-10 661 585)"/>
+  <circle cx="150" cy="700" r="9" fill="#c9f75a" opacity="0.45"/>
+  <circle cx="660" cy="300" r="8" fill="#c9f75a" opacity="0.4"/>
+
+  <rect x="0" y="760" width="800" height="240" fill="url(#fade)"/>
+</svg>

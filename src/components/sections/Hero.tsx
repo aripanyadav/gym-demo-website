@@ -11,7 +11,7 @@ export default function Hero({ onJoin }: Props) {
     <section className="hero" id="home" aria-labelledby="hero-title">
       <div className="hero__media" aria-hidden="true">
         <img
-          src="/images/hero.jpg"
+          src="/images/hero.svg"
           alt=""
           width={1200}
           height={800}

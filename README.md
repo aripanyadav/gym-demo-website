@@ -2,7 +2,7 @@
 
 A production-style, fully responsive single-page website for a fictional premium gym in Kathmandu. Built as a portfolio project with React, TypeScript and hand-written CSS — no UI framework, no template shortcuts.
 
-![Forgehaus Fitness](public/og-cover.jpg)
+![Forgehaus Fitness](public/og-cover.png)
 
 ## Highlights
 
@@ -89,20 +89,21 @@ src/
 
 - **Copy, prices, trainers, timetable, FAQs** — edit `src/data/content.ts`.
 - **Colours, spacing, radii, fonts** — edit the custom properties in `src/index.css`.
-- **Images** — replace files in `public/images/` (keep the same filenames). Update `public/og-cover.jpg` for social previews.
+- **Images** — visuals are generated in code (SVG/PNG), no photos. Replace `public/images/hero.svg`, `about.svg`, `about-2.svg`. Update `public/og-cover.png` for social previews.
 - **Contact details / address / hours** — the `brand` object in `src/data/content.ts`.
 
 ## Images
 
-All photography is **CC0 / public domain** and shows no identifiable people, stored locally in `public/images/` so the site works offline.
+All visuals are **generated in code** — hand-written SVG (dark theme, lime-green accent, abstract gym shapes: dumbbell, kettlebell, barbell, gradients and geometric patterns). No photography, no downloaded or copied images, no identifiable people, no logos. Stored locally in `public/images/` so the site works offline.
 
-| File | Source | License |
-| ---- | ------ | ------- |
-| `hero.jpg`, `og-cover.jpg` | “Gym 01 16k Panorama” — Sergej Majboroda via Poly Haven (Wikimedia Commons) | CC0 |
-| `about.jpg` | “Wrestling gym panorama” — Poly Haven (Wikimedia Commons) | CC0 |
-| `about-2.jpg` | “01 Wrestling gym” — Poly Haven (Wikimedia Commons) | CC0 |
+| File | Format | Notes |
+| ---- | ------ | ----- |
+| `hero.svg` | SVG | wide banner background for the hero |
+| `about.svg` | SVG | portrait (4:5) card for the About section |
+| `about-2.svg` | SVG | square (1:1) card for the About section |
+| `og-cover.png` | PNG (1200x630) | social/Open Graph cover, generated from `og-cover.svg`, `<150 KB` |
 
-No member, trainer or before/after photos are used — trainer and member visuals are CSS-generated monograms/stat panels. Replace with your own licensed brand photography before a commercial launch.
+No member, trainer or before/after photos are used — trainer and member visuals are CSS-generated monograms/stat panels.
 
 ## Notes
 

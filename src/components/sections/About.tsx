@@ -10,7 +10,7 @@ export default function About() {
         <div className="about__media" data-reveal>
           <div className="about__frame">
             <img
-              src="/images/about.jpg"
+              src="/images/about.svg"
               alt="The Forgehaus training floor"
               width={1200}
               height={800}
@@ -24,7 +24,7 @@ export default function About() {
           </div>
           <div className="about__mini">
             <img
-              src="/images/about-2.jpg"
+              src="/images/about-2.svg"
               alt="Another view inside the Forgehaus training floor"
               width={1200}
               height={800}
