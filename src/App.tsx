@@ -46,7 +46,7 @@ export default function App() {
   return (
     <>
       <Preloader />
-      <a className="skip-link" href="#main">
+      <a className="skip-link" href={`${import.meta.env.BASE_URL}#main`}>
         Skip to content
       </a>
 

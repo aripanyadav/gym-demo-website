@@ -1,7 +1,14 @@
 import { useEffect, useState } from 'react'
 
+const BASE_URL = import.meta.env.BASE_URL
+const BASE_PREFIX = BASE_URL.replace(/\/+$/, '')
+
 function normalize(path: string): string {
-  const trimmed = path.replace(/\/+$/, '')
+  let value = path
+  if (BASE_PREFIX && (value === BASE_PREFIX || value.startsWith(`${BASE_PREFIX}/`))) {
+    value = value.slice(BASE_PREFIX.length)
+  }
+  const trimmed = value.replace(/\/+$/, '')
   return trimmed === '' ? '/' : trimmed
 }
 

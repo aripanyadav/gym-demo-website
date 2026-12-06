@@ -2,7 +2,7 @@ import { useEffect } from 'react'
 import DemoBanner from '../components/ui/DemoBanner'
 import Footer from '../components/layout/Footer'
 import ScrollToTop from '../components/ui/ScrollToTop'
-import { handleNavClick } from '../router'
+import { handleNavClick, withBase } from '../router'
 import './LegalPage.css'
 
 type Props = {
@@ -26,7 +26,7 @@ export default function LegalPage({ title, eyebrow, intro, children }: Props) {
       <DemoBanner />
       <main className="page legal" id="main">
         <div className="container legal__inner">
-          <a className="legal__back" href="/" onClick={handleNavClick('/')}>
+          <a className="legal__back" href={withBase('/')} onClick={handleNavClick('/')}>
             ← Back to home
           </a>
           <p className="eyebrow">{eyebrow}</p>

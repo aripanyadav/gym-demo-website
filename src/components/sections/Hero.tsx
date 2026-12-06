@@ -1,5 +1,6 @@
 import Icon from '../ui/Icon'
 import { heroStats } from '../../data/content'
+import { asset } from '../../router'
 import './Hero.css'
 
 type Props = {
@@ -11,7 +12,7 @@ export default function Hero({ onJoin }: Props) {
     <section className="hero" id="home" aria-labelledby="hero-title">
       <div className="hero__media" aria-hidden="true">
         <img
-          src="/images/hero.svg"
+          src={asset('images/hero.svg')}
           alt=""
           width={1200}
           height={800}

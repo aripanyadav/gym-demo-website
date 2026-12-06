@@ -1,13 +1,15 @@
 import Icon from '../ui/Icon'
 import { brand, navLinks, services, socials } from '../../data/content'
-import { handleNavClick } from '../../router'
+import { handleNavClick, withBase } from '../../router'
 import './Footer.css'
 
+const BASE_URL = import.meta.env.BASE_URL
+
 const explore = [
-  ...navLinks.map((link) => ({ label: link.label, href: `#${link.id}` })),
-  { label: 'Success stories', href: '#stories' },
-  { label: 'BMI calculator', href: '#bmi' },
-  { label: 'FAQ', href: '#faq' },
+  ...navLinks.map((link) => ({ label: link.label, href: `${BASE_URL}#${link.id}` })),
+  { label: 'Success stories', href: `${BASE_URL}#stories` },
+  { label: 'BMI calculator', href: `${BASE_URL}#bmi` },
+  { label: 'FAQ', href: `${BASE_URL}#faq` },
 ]
 
 export default function Footer() {
@@ -17,7 +19,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="container footer__grid">
         <div className="footer__brand">
-          <a className="brand" href="#home" aria-label="Forgehaus Fitness — back to top">
+          <a className="brand" href={`${BASE_URL}#home`} aria-label="Forgehaus Fitness — back to top">
             <span className="brand__mark">
               <Icon name="zap" size={20} />
             </span>
@@ -61,7 +63,7 @@ export default function Footer() {
           <ul>
             {services.slice(0, 6).map((service) => (
               <li key={service.title}>
-                <a href="#services">{service.title}</a>
+                <a href={`${BASE_URL}#services`}>{service.title}</a>
               </li>
             ))}
           </ul>
@@ -98,8 +100,8 @@ export default function Footer() {
           details, prices and member stories are illustrative, not a real business.
         </p>
         <div className="footer__legal">
-          <a href="/privacy" onClick={handleNavClick('/privacy')}>Privacy</a>
-          <a href="/terms" onClick={handleNavClick('/terms')}>Terms</a>
+          <a href={withBase('/privacy')} onClick={handleNavClick('/privacy')}>Privacy</a>
+          <a href={withBase('/terms')} onClick={handleNavClick('/terms')}>Terms</a>
         </div>
       </div>
     </footer>

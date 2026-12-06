@@ -4,6 +4,8 @@ import { brand, navIds, navLinks } from '../../data/content'
 import { useActiveSection } from '../../hooks/useActiveSection'
 import './Navbar.css'
 
+const BASE_URL = import.meta.env.BASE_URL
+
 type Props = {
   onJoin: () => void
 }
@@ -58,7 +60,7 @@ export default function Navbar({ onJoin }: Props) {
     <>
       <header className={`nav${scrolled ? ' nav--scrolled' : ''}`}>
         <div className="container nav__inner">
-          <a className="brand" href="#home" aria-label="Forgehaus Fitness — back to top">
+          <a className="brand" href={`${BASE_URL}#home`} aria-label="Forgehaus Fitness — back to top">
             <span className="brand__mark">
               <Icon name="zap" size={20} />
             </span>
@@ -73,7 +75,7 @@ export default function Navbar({ onJoin }: Props) {
               <a
                 key={link.id}
                 className={`nav__link${active === link.id ? ' is-active' : ''}`}
-                href={`#${link.id}`}
+                href={`${BASE_URL}#${link.id}`}
                 aria-current={active === link.id ? 'true' : undefined}
               >
                 {link.label}
@@ -110,7 +112,7 @@ export default function Navbar({ onJoin }: Props) {
         aria-hidden={!menuOpen}
       >
         <div className="container mobile__head">
-          <a className="brand" href="#home" onClick={closeMenu}>
+          <a className="brand" href={`${BASE_URL}#home`} onClick={closeMenu}>
             <span className="brand__mark">
               <Icon name="zap" size={20} />
             </span>
@@ -135,7 +137,7 @@ export default function Navbar({ onJoin }: Props) {
             <a
               key={link.id}
               className={`mobile__link${active === link.id ? ' is-active' : ''}`}
-              href={`#${link.id}`}
+              href={`${BASE_URL}#${link.id}`}
               onClick={closeMenu}
             >
               <span>{link.label}</span>

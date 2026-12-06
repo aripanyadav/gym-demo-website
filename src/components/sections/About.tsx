@@ -1,6 +1,7 @@
 import Icon from '../ui/Icon'
 import SectionHeading from '../ui/SectionHeading'
 import { aboutPoints, aboutStats, brand } from '../../data/content'
+import { asset } from '../../router'
 import './About.css'
 
 export default function About() {
@@ -10,7 +11,7 @@ export default function About() {
         <div className="about__media" data-reveal>
           <div className="about__frame">
             <img
-              src="/images/about.svg"
+              src={asset('images/about.svg')}
               alt="The Forgehaus training floor"
               width={1200}
               height={800}
@@ -24,7 +25,7 @@ export default function About() {
           </div>
           <div className="about__mini">
             <img
-              src="/images/about-2.svg"
+              src={asset('images/about-2.svg')}
               alt="Another view inside the Forgehaus training floor"
               width={1200}
               height={800}
